@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BelajarTKA — Ruang Baca Modern untuk Persiapan SNBP & SNBT</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- AOS (scroll reveal), Swiper (carousel), Vanilla-tilt -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  <link rel="stylesheet" href="https://unpkg.com/swiper@8/swiper-bundle.min.css" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Meta theme-color using Calm Study palette -->
+  <meta name="theme-color" content="#87A96B" />
+</head>
+<body class="light">
+  <div id="site-root">
+    <!-- NAVBAR -->
+    <header class="nav glass" id="navbar">
+      <div class="container nav-inner">
+        <a class="brand" href="#">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" aria-hidden>
+            <rect x="2" y="4" width="20" height="16" rx="4" fill="#FAF6EF"/>
+            <path d="M6 10c2-3 5-4 8-2" stroke="#5F8575" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span class="brand-text">BelajarTKA</span>
+        </a>
+
+        <nav class="nav-links">
+          <a href="#home">Home</a>
+          <a href="#materi">Belajar TKA</a>
+          <a href="#snbp">SNBP</a>
+          <a href="#snbt">SNBT</a>
+          <a href="#tryout">Tryout</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button id="darkToggle" class="btn small ghost" aria-label="Toggle dark mode">🌗</button>
+          <a class="btn primary" href="#tryout">Mulai Tryout</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="hero-bg" aria-hidden>
+        <img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=abc" alt="Siswa belajar"/>
+        <div class="bg-overlay"></div>
+        <!-- floating leaves SVG particles -->
+        <div class="particles" aria-hidden>
+          <svg class="leaf l1" viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" fill="#87A96B" opacity="0.06"/></svg>
+          <svg class="leaf l2" viewBox="0 0 100 100"><ellipse cx="50" cy="50" rx="45" ry="28" fill="#5F8575" opacity="0.05"/></svg>
+        </div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-left" data-aos="fade-up">
+          <h1 class="headline"><span id="typed"></span></h1>
+          <p class="subhead">Ruang baca digital ramah mata untuk persiapan TKA, SNBP & SNBT — materi terstruktur, latihan interaktif, dan tryout simulasi.</p>
+
+          <div class="hero-cta">
+            <a class="btn primary large" href="#materi">Mulai Belajar</a>
+            <a class="btn ghost large" href="#tryout">Jadwal Tryout</a>
+          </div>
+
+          <div class="stats" aria-hidden>
+            <div class="stat" data-aos="fade-up" data-aos-delay="100"><strong class="count" data-target="3240">0</strong><span>Soal</span></div>
+            <div class="stat" data-aos="fade-up" data-aos-delay="200"><strong class="count" data-target="18900">0</strong><span>Pengguna</span></div>
+            <div class="stat" data-aos="fade-up" data-aos-delay="300"><strong class="count" data-target="4200">0</strong><span>Lolos PTN</span></div>
+          </div>
+        </div>
+
+        <div class="hero-right" data-aos="fade-left">
+          <div class="countdown card soft-shadow">
+            <h4>Countdown UTBK</h4>
+            <div id="flipCountdown" class="flip-grid">
+              <div class="flip-col"><div class="flip"><span class="value" id="days">00</span><label>Hari</label></div></div>
+              <div class="flip-col"><div class="flip"><span class="value" id="hours">00</span><label>Jam</label></div></div>
+              <div class="flip-col"><div class="flip"><span class="value" id="mins">00</span><label>Menit</label></div></div>
+              <div class="flip-col"><div class="flip"><span class="value" id="secs">00</span><label>Detik</label></div></div>
+            </div>
+            <small class="muted">Persiapkan dirimu dengan bank soal dan pembahasan lengkap.</small>
+          </div>
+
+          <div class="cards-grid">
+            <div class="feature card tilt" data-tilt data-tilt-max="6">
+              <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?q=80&w=800&auto=format&fit=crop&s=def" alt="Materi"/>
+              <div class="card-body">
+                <h5>Materi Terstruktur</h5>
+                <p>Ringkas & lengkap dengan progress tracking.</p>
+              </div>
+            </div>
+            <div class="feature card tilt" data-tilt data-tilt-max="6">
+              <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=800&auto=format&fit=crop&s=ghi" alt="Quiz"/>
+              <div class="card-body">
+                <h5>Quiz Interaktif</h5>
+                <p>Timer, skor otomatis, pembahasan step-by-step.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- animated timeline preview -->
+      <div class="timeline-preview container" data-aos="fade-up">
+        <h4>Alur SNBP & SNBT</h4>
+        <div class="timeline">
+          <div class="node">Pendaftaran</div>
+          <div class="node">Pengisian Pilihan</div>
+          <div class="node">Tryout & Persiapan</div>
+          <div class="node">Pengumuman</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES / Advantages -->
+    <section class="container features" data-aos="fade-up">
+      <h3>Kenapa BelajarTKA?</h3>
+      <div class="feature-cards">
+        <div class="adv card hover-tilt" data-aos="zoom-in" data-aos-delay="50">
+          <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#FAF6EF"/></svg>
+          <h5>Fokus pada Kualitas</h5>
+          <p>Soal berkualitas & pembahasan mudah dipahami.</p>
+        </div>
+        <div class="adv card hover-tilt" data-aos="zoom-in" data-aos-delay="100">
+          <svg class="icon" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="6" fill="#FAF6EF"/></svg>
+          <h5>Ramah Mata</h5>
+          <p>Palet nyaman untuk sesi belajar panjang.</p>
+        </div>
+        <div class="adv card hover-tilt" data-aos="zoom-in" data-aos-delay="150">
+          <svg class="icon" viewBox="0 0 24 24"><path d="M3 12h18" stroke="#5F8575" stroke-width="1.5" stroke-linecap="round"/></svg>
+          <h5>Interaktif</h5>
+          <p>Tryout real-time, leaderboard, dan statistik.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="container testimonials" data-aos="fade-up">
+      <h3>Testimoni</h3>
+      <div class="swiper-container">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide card soft-shadow">
+            <p>"Materinya terstruktur dan UI-nya nyaman banget buat belajar lama." — Rizqa, SMA</p>
+          </div>
+          <div class="swiper-slide card soft-shadow">
+            <p>"Tryout-nya real-time, bikin tahu kemampuan sebenarnya." — Adi, SMK</p>
+          </div>
+          <div class="swiper-slide card soft-shadow">
+            <p>"Pembahasan detail sangat membantu untuk memahami konsep." — Sari, SMA</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="foot-left">
+          <strong>BelajarTKA</strong>
+          <p class="muted">Ruang baca modern untuk persiapan PTN.</p>
+        </div>
+        <div class="foot-right">
+          <small class="muted">© 2026 BelajarTKA · Dibuat untuk kenyamanan belajar</small>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://unpkg.com/swiper@8/swiper-bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vanilla-tilt@1.7.2/dist/vanilla-tilt.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+  <script src="https://unpkg.com/gsap@3/dist/gsap.min.js"></script>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
